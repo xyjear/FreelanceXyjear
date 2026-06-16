@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Sessions — track folder, not files inside
+sessions/*
+!sessions/.gitkeep
+*.session
+*.session-journal
+
+# Runtime
+data/*
+!data/.gitkeep
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Planning
+planning/

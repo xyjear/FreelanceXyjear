@@ -1,0 +1,17 @@
+type: web
+runtime: python
+name: freelance-xyjear
+buildCommand: pip install -r requirements.txt
+startCommand: python -m src
+healthCheckPath: /health
+envVars:
+  - key: TELEGRAM_API_ID
+    sync: false
+  - key: TELEGRAM_API_HASH
+    sync: false
+  - key: TELEGRAM_BOT_TOKEN
+    sync: false
+  - key: ADMIN_CHAT_ID
+    sync: false
+  - key: POLL_INTERVAL
+    value: "5"
